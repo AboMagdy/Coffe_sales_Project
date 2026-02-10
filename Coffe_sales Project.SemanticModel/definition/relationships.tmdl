@@ -1,0 +1,5 @@
+relationship d4a19984-6634-4ad4-bd4c-46b07d5fbd06
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Coffe_sales.Date
+	toColumn: LocalDateTable_ef76f349-35b7-4925-920d-58ac9805b36a.Date
+

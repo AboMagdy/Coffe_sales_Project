@@ -1,0 +1,284 @@
+table Coffe_sales
+	lineageTag: 37a9209a-3688-45fe-b144-be877cecb9a9
+
+	/// Total revenue from all coffee sales
+	measure 'Total Sales' = SUM('Coffe_sales'[money])
+		formatString: $#,##0.00
+		lineageTag: 37a3d4f8-2380-491d-b571-830d09034a91
+
+		changedProperty = IsHidden
+
+	/// Total number of transactions
+	measure 'Total Transactions' = COUNTROWS('Coffe_sales')
+		formatString: #,##0
+		lineageTag: f76f570b-aa4e-4dea-a284-3ebccc8345ed
+
+		changedProperty = IsHidden
+
+	/// Average value per transaction
+	measure 'Average Transaction Value' = DIVIDE([Total Sales], [Total Transactions], 0)
+		formatString: $#,##0.00
+		lineageTag: e7a7d7b8-b634-4def-9d2c-f94205060d1d
+
+		changedProperty = IsHidden
+
+	/// Total sales paid by card
+	measure 'Card Sales' = CALCULATE([Total Sales], 'Coffe_sales'[cash_type] = "card")
+		formatString: $#,##0.00
+		lineageTag: 05eee08a-3d8c-44d2-b0d9-cabbbb8d978f
+
+		changedProperty = IsHidden
+
+	/// Total sales paid by cash
+	measure 'Cash Sales' = CALCULATE([Total Sales], 'Coffe_sales'[cash_type] = "cash")
+		formatString: $#,##0.00
+		lineageTag: e33be967-f360-4eb7-96a1-5234bac1c6b8
+
+		changedProperty = IsHidden
+
+	/// Percentage of sales made by card
+	measure 'Card % of Sales' = DIVIDE([Card Sales], [Total Sales], 0)
+		formatString: 0.0%
+		lineageTag: f7242210-e38d-4e6f-b47a-3a738f6cc568
+
+		changedProperty = IsHidden
+
+	/// Difference in sales compared to previous month
+	measure 'Sales vs Previous Month' =
+			VAR CurrentSales = [Total Sales]
+			VAR PreviousMonthSales = CALCULATE([Total Sales], DATEADD('Coffe_sales'[Date], -1, MONTH))
+			RETURN CurrentSales - PreviousMonthSales
+		formatString: $#,##0.00
+		lineageTag: e39b2c50-91fb-4a6e-87a8-794e90e3a85d
+
+		changedProperty = IsHidden
+
+	/// Percentage growth in sales compared to previous month
+	measure 'Sales Growth %' =
+			VAR CurrentSales = [Total Sales]
+			VAR PreviousMonthSales = CALCULATE([Total Sales], DATEADD('Coffe_sales'[Date], -1, MONTH))
+			RETURN DIVIDE(CurrentSales - PreviousMonthSales, PreviousMonthSales, 0)
+		formatString: 0.0%
+		lineageTag: 8c02834e-ee0d-4be6-a0b7-b0a5162b3039
+
+		changedProperty = IsHidden
+
+	/// Month-to-date sales
+	measure 'MTD Sales' = TOTALMTD([Total Sales], 'Coffe_sales'[Date])
+		formatString: $#,##0.00
+		lineageTag: 45667b2c-1253-472f-92d4-74b81ef5ee2a
+
+		changedProperty = IsHidden
+
+	/// Top selling coffee type by revenue
+	measure 'Best Selling Product' =
+			VAR BestProduct = TOPN(1, VALUES('Coffe_sales'[coffee_name]), [Total Sales], DESC)
+			RETURN CONCATENATEX(BestProduct, 'Coffe_sales'[coffee_name], ", ")
+		lineageTag: e592a47f-787c-4788-83d0-d4855dd75736
+
+		changedProperty = IsHidden
+
+	/// Hour with most transactions
+	measure 'Peak Hour' =
+			VAR PeakHour = TOPN(1, VALUES('Coffe_sales'[hour_of_day]), [Total Transactions], DESC)
+			RETURN CONCATENATEX(PeakHour, FORMAT('Coffe_sales'[hour_of_day], "00") & ":00", ", ")
+		lineageTag: 2465f090-9e2f-457c-a527-08b992fec2a4
+
+		changedProperty = IsHidden
+
+	measure 'Transactions by Card' = CALCULATE([Total Transactions], 'Coffe_sales'[cash_type] = "card")
+		formatString: #,##0
+		lineageTag: ae969e0f-5a24-41bf-85ac-3284d7e07ca9
+
+		changedProperty = IsHidden
+
+	measure 'Transactions by Cash' = CALCULATE([Total Transactions], 'Coffe_sales'[cash_type] = "cash")
+		formatString: #,##0
+		lineageTag: 3766952f-c76b-4310-b3d2-deef2fb26343
+
+		changedProperty = IsHidden
+
+	measure 'Morning Sales' = CALCULATE([Total Sales], 'Coffe_sales'[Time_of_Day] = "Morning")
+		formatString: $#,##0.00
+		lineageTag: b9241ae2-d45f-4326-9502-c9f7ff245f65
+
+		changedProperty = IsHidden
+
+	measure 'Afternoon Sales' = CALCULATE([Total Sales], 'Coffe_sales'[Time_of_Day] = "Afternoon")
+		formatString: $#,##0.00
+		lineageTag: ea9c63de-3a98-4f6b-b8eb-76de2ecced44
+
+		changedProperty = IsHidden
+
+	measure 'Night Sales' = CALCULATE([Total Sales], 'Coffe_sales'[Time_of_Day] = "Night")
+		formatString: $#,##0.00
+		lineageTag: a0ff1cc0-c45a-400a-9fa1-7ffba7334811
+
+		changedProperty = IsHidden
+
+	measure 'Weekend Sales' = CALCULATE([Total Sales], 'Coffe_sales'[Weekday] IN {"Sat", "Sun"})
+		formatString: $#,##0.00
+		lineageTag: 1328424b-0bad-4ee3-9576-bebb28e05382
+
+		changedProperty = IsHidden
+
+	measure 'Weekday Sales' = CALCULATE([Total Sales], NOT('Coffe_sales'[Weekday] IN {"Sat", "Sun"}))
+		formatString: $#,##0.00
+		lineageTag: 8943385c-7b87-4ae3-8fa0-37803cf280dd
+
+		changedProperty = IsHidden
+
+	/// Growth percentage with arrow indicator
+	measure 'Growth Indicator' =
+			VAR GrowthPct = [Sales Growth %]
+			VAR Arrow = IF(GrowthPct >= 0, UNICHAR(8593), UNICHAR(8595))
+			RETURN Arrow & " " & FORMAT(GrowthPct, "0.0%")
+		lineageTag: 7ff5c5b0-5eed-411c-9eb8-e8d70cab6f87
+
+	/// Returns 1 for positive, 0 for negative - used for conditional formatting
+	measure 'Growth Color Value' = IF([Sales Growth %] >= 0, 1, 0)
+		lineageTag: 4a08fc9e-4b7b-4ffe-b767-93939622028f
+
+	column hour_of_day
+		dataType: int64
+		formatString: 0
+		lineageTag: 65f2ff50-116c-4e60-9ffb-24467997d90f
+		summarizeBy: sum
+		sourceColumn: hour_of_day
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column cash_type
+		dataType: string
+		lineageTag: 76f0c127-2c74-4225-bb6f-57abb498a03b
+		summarizeBy: none
+		sourceColumn: cash_type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column money
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 66da3be3-121f-461d-b455-9b5e4d504270
+		summarizeBy: sum
+		sourceColumn: money
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column coffee_name
+		dataType: string
+		lineageTag: 94ec5dd4-343d-474c-abb1-6b6d687ee357
+		summarizeBy: none
+		sourceColumn: coffee_name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Time_of_Day
+		dataType: string
+		lineageTag: 393bcd19-1e90-4fbf-b858-9926e0844ae7
+		summarizeBy: none
+		sourceColumn: Time_of_Day
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday
+		dataType: string
+		lineageTag: 67186575-e99e-4197-8043-900ec6869aaa
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: Weekdaysort
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_name
+		dataType: string
+		lineageTag: 7299dda6-a27b-440a-94d0-b87dcddd876b
+		summarizeBy: none
+		sourceColumn: Month_name
+		sortByColumn: Monthsort
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekdaysort
+		dataType: int64
+		formatString: 0
+		lineageTag: fbda1819-a2eb-4d44-9241-c61cab2899d5
+		summarizeBy: sum
+		sourceColumn: Weekdaysort
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monthsort
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f5d504d-7467-41e2-863b-ff9ac4d9e93d
+		summarizeBy: sum
+		sourceColumn: Monthsort
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 381f3510-f9d1-4420-bbcc-8c2c316808f7
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: d4a19984-6634-4ad4-bd4c-46b07d5fbd06
+			defaultHierarchy: LocalDateTable_ef76f349-35b7-4925-920d-58ac9805b36a.'Date Hierarchy'
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 85553f61-a9f1-44dc-9cae-20a36400a330
+		summarizeBy: none
+		sourceColumn: Time
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	partition Coffe_sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\M.Allam\Power-BI_Projects\New Projects Not Done\Coffe_sales Project\Coffe_sales.csv"),[Delimiter=",", Columns=11, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"hour_of_day", Int64.Type}, {"cash_type", type text}, {"money", Currency.Type}, {"coffee_name", type text}, {"Time_of_Day", type text}, {"Weekday", type text}, {"Month_name", type text}, {"Weekdaysort", Int64.Type}, {"Monthsort", Int64.Type}, {"Date", type date}, {"Time", type time}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

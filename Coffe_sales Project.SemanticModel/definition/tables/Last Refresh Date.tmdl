@@ -1,0 +1,23 @@
+table 'Last Refresh Date'
+	lineageTag: b79cb2fa-ea29-4741-ac2d-9376b36c78a5
+
+	column 'Last Refresh Date'
+		dataType: string
+		lineageTag: 606c2ba0-7089-4c96-b91c-89ea8af7f46e
+		summarizeBy: none
+		sourceColumn: Last Refresh Date
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Last Refresh Date' = m
+		mode: import
+		source =
+				let
+				    Source = #table( {"Last Refresh Date"}, {{DateTime.LocalNow()}} )
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Last Refresh Date","Coffe_sales"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Last Refresh Date'
+ref table Coffe_sales
+ref table DateTableTemplate_61292f58-5c82-4b15-8fe9-9f19cdebdad3
+ref table LocalDateTable_ef76f349-35b7-4925-920d-58ac9805b36a
+
+ref cultureInfo en-US
+

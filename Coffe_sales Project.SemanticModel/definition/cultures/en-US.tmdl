@@ -1,0 +1,4162 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "last_refresh_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Last Refresh Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "last refresh date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "refresh date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "last refresh moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "refresh moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "last refresh period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "refresh period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "end refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "final refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "closing refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "concluding refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "finishing refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "former refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "last_refresh_date.last_refresh_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Last Refresh Date",
+			          "ConceptualProperty": "Last Refresh Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "last refresh date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "last refresh date name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "refresh date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "last refresh moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "refresh moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "last refresh period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "refresh period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "end refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "final refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "closing refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "concluding refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "finishing refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "former refresh date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "coffe_sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "coffe sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Coffe_sales": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "coffe auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "coffe transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "coffe deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "coffe trade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "coffe vending": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "coffe retailing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "coffe selling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.hour_of_day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "hour_of_day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hour of day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hour_of_day": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "period of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "era of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "epoch of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "age of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.cash_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "cash_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cash type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cash_type": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cash category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cash genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cash manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cash variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "cash brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "cash class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.money": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "money"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "money": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "currency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "coinage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dosh": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dough": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "change": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "ready": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "bread": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "wealth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.coffee_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "coffee_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "coffee name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "coffee_name": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "coffee": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "coffee nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "coffee title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "coffee label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "coffee tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "chocolate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "brown": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "tan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "russet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "brunet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "brunette": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "Coffee Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.time_of_day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Time_of_Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "time of day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Time_of_Day": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "duration of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "interval of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "moment of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "period of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "timetable of day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.weekday": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Weekday"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "weekday": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ordinary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "standard": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "basic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "routine": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.month_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Month_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Month_name": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "month nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "month title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "month label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "month tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "mth name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.weekdaysort": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Weekdaysort"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "weekdaysort": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.monthsort": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Monthsort"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monthsort": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "coffe_sale.date.date_hierarchy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date hierarchy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "coffe_sale.date.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "coffe_sale.date.quarter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Quarter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "moment quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "coffe_sale.date.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "coffe_sale.date.day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "coffe_sale.time": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Time"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "time": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "duration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "timetable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "coffe_sale.total_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Total Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "total sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "aggregate sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.total_transactions": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Total Transactions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total transactions": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "transactions": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total connection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total relation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "connection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "relation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "total dealing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "total contact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "total communication": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "total business": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.average_transaction_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Average Transaction Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "average transaction value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "transaction value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "average transaction assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "transaction assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "average transaction worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average transaction price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average transaction cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average transaction charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "average transaction rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "transaction worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "transaction price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "Average Transaction": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.card_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Card Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "card sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "card sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.cash_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Cash Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cash sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cash sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.card__of_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Card % of Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "card % of sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "card percentage of sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "card pct of sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "card % of sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.sales_vs_previous_month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Sales vs Previous Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sales vs previous month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale vs previous mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "sale vs previous month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.sales_growth_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Sales Growth %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sales growth %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale growth percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "sale growth pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "sale growth %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.MTD_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "MTD Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MTD sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "mtd sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.best_selling_product": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Best Selling Product"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "best selling product": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "product": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "selling product": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "best selling artifact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "selling artifact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "best selling item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "best selling merchandise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "best selling produce": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "artifact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "selling item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "selling merchandise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "selling produce": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.peak_hour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Peak Hour"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "peak hour": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "peak period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "peak era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "peak epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "peak age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.transactions_by_card": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Transactions by Card"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "transactions by card": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "transactions": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "connection by card": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "relation by card": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dealing by card": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "contact by card": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "communication by card": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "business by card": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "connection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "relation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "industry by card": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "dealing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.transactions_by_cash": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Transactions by Cash"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "transactions by cash": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "transactions": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "connection by cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "relation by cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dealing by cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "contact by cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "communication by cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "business by cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "connection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "relation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "industry by cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "dealing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.morning_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Morning Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "morning sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "morning sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.afternoon_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Afternoon Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "afternoon sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "afternoon sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.night_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Night Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "night sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "night sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.weekend_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Weekend Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "weekend sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "weekend sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.weekday_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Weekday Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "weekday sales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sales": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "weekday sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.growth_indicator": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Growth Indicator"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "growth indicator": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "indicator": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "growth pointer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "pointer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "growth needle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "growth gage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "growth gauge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "growth dial": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "growth meter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "growth display": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "needle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "gage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "coffe_sale.growth_color_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Coffe_sales",
+			          "ConceptualProperty": "Growth Color Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "growth color value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "color value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "growth color assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "color assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "growth color worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "growth color price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "growth color cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "growth color charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "growth color rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "color worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "color price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "coffe_sale_date_date_hierarchy_has_coffe_sale_date_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.date_hierarchy"
+			          }
+			        },
+			        "coffe_sale.date.year": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.date.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_years"
+			        }
+			      ]
+			    },
+			    "coffe_sale_date_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale.date": {
+			          "Target": {
+			            "Entity": "coffe_sale.date"
+			          }
+			        },
+			        "coffe_sale.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale.date"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.date.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_date_hierarchies"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_growth_color_value": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.growth_color_value": {
+			          "Target": {
+			            "Entity": "coffe_sale.growth_color_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.growth_color_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_growth_color_value"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_growth_indicator": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.growth_indicator": {
+			          "Target": {
+			            "Entity": "coffe_sale.growth_indicator"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.growth_indicator"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_growth_indicator"
+			        },
+			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "coffe_sale.growth_indicator"
+			            },
+			            "Verbs": [
+			              {
+			                "indicate": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "coffe_sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "growth_indicator_indicate_coffe_sales"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale.growth_indicator"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "growth_indicator_have_coffe_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_weekday_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.weekday_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.weekday_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.weekday_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_weekday_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_weekend_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.weekend_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.weekend_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.weekend_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_weekend_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_night_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.night_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.night_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.night_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_night_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_afternoon_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.afternoon_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.afternoon_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.afternoon_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_afternoon_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_morning_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.morning_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.morning_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.morning_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_morning_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_transactions_by_cash": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.transactions_by_cash": {
+			          "Target": {
+			            "Entity": "coffe_sale.transactions_by_cash"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.transactions_by_cash"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_transactions_by_cash"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_transactions_by_card": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.transactions_by_card": {
+			          "Target": {
+			            "Entity": "coffe_sale.transactions_by_card"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.transactions_by_card"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_transactions_by_card"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_peak_hour": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.peak_hour": {
+			          "Target": {
+			            "Entity": "coffe_sale.peak_hour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.peak_hour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_peak_hour"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_best_selling_product": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.best_selling_product": {
+			          "Target": {
+			            "Entity": "coffe_sale.best_selling_product"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.best_selling_product"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_best_selling_product"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_MTD_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.MTD_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.MTD_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.MTD_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_MTD_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_sales_growth_": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.sales_growth_": {
+			          "Target": {
+			            "Entity": "coffe_sale.sales_growth_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.sales_growth_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_sales_growth_"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_sales_vs_previous_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.sales_vs_previous_month": {
+			          "Target": {
+			            "Entity": "coffe_sale.sales_vs_previous_month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.sales_vs_previous_month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_sales_vs_previous_month"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_card__of_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.card__of_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.card__of_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.card__of_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_card__of_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_cash_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.cash_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.cash_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.cash_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_cash_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_card_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.card_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.card_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.card_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_card_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_average_transaction_value": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.average_transaction_value": {
+			          "Target": {
+			            "Entity": "coffe_sale.average_transaction_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.average_transaction_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_average_transaction_value"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_total_transactions": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.total_transactions": {
+			          "Target": {
+			            "Entity": "coffe_sale.total_transactions"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.total_transactions"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_total_transactions"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_total_sales": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.total_sales": {
+			          "Target": {
+			            "Entity": "coffe_sale.total_sales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.total_sales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_total_sales"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_time": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.time": {
+			          "Target": {
+			            "Entity": "coffe_sale.time"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.time"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_times"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.date": {
+			          "Target": {
+			            "Entity": "coffe_sale.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_dates"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_monthsort": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.monthsort": {
+			          "Target": {
+			            "Entity": "coffe_sale.monthsort"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.monthsort"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_monthsorts"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_weekdaysort": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.weekdaysort": {
+			          "Target": {
+			            "Entity": "coffe_sale.weekdaysort"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.weekdaysort"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_weekdaysorts"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_month_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.month_name": {
+			          "Target": {
+			            "Entity": "coffe_sale.month_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.month_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_month_names"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_weekday": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.weekday": {
+			          "Target": {
+			            "Entity": "coffe_sale.weekday"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.weekday"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_weekdays"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_time_of_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.time_of_day": {
+			          "Target": {
+			            "Entity": "coffe_sale.time_of_day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.time_of_day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_time_of_day"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_coffee_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.coffee_name": {
+			          "Target": {
+			            "Entity": "coffe_sale.coffee_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.coffee_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_coffee_names"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_money": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.money": {
+			          "Target": {
+			            "Entity": "coffe_sale.money"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.money"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_monies"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "coffe_sale.money"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "money_indicates_how_expensive_coffe_sales_are"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_cash_type": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.cash_type": {
+			          "Target": {
+			            "Entity": "coffe_sale.cash_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.cash_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_cash_types"
+			        }
+			      ]
+			    },
+			    "coffe_sale_has_hour_of_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale": {
+			          "Target": {
+			            "Entity": "coffe_sale"
+			          }
+			        },
+			        "coffe_sale.hour_of_day": {
+			          "Target": {
+			            "Entity": "coffe_sale.hour_of_day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.hour_of_day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "coffe_sales_have_hour_of_day"
+			        }
+			      ]
+			    },
+			    "last_refresh_date_has_last_refresh_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Last Refresh Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "last_refresh_date": {
+			          "Target": {
+			            "Entity": "last_refresh_date"
+			          }
+			        },
+			        "last_refresh_date.last_refresh_date": {
+			          "Target": {
+			            "Entity": "last_refresh_date.last_refresh_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "last_refresh_date"
+			            },
+			            "Object": {
+			              "Role": "last_refresh_date.last_refresh_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "last_refresh_dates_have_last_refresh_dates"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "last_refresh_date"
+			            },
+			            "Name": {
+			              "Role": "last_refresh_date.last_refresh_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "last_refresh_dates_are_names_IDs_of_last_refresh_dates"
+			        }
+			      ]
+			    },
+			    "coffe_sale_date_date_hierarchy_has_coffe_sale_date_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.date_hierarchy"
+			          }
+			        },
+			        "coffe_sale.date.quarter": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.date.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_quarters"
+			        }
+			      ]
+			    },
+			    "coffe_sale_date_date_hierarchy_has_coffe_sale_date_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.date_hierarchy"
+			          }
+			        },
+			        "coffe_sale.date.month": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.date.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_months"
+			        }
+			      ]
+			    },
+			    "coffe_sale_date_date_hierarchy_has_coffe_sale_date_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Coffe_sales"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "coffe_sale.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.date_hierarchy"
+			          }
+			        },
+			        "coffe_sale.date.day": {
+			          "Target": {
+			            "Entity": "coffe_sale.date.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "coffe_sale.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "coffe_sale.date.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_days"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

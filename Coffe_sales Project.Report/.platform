@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Coffe_sales Project"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "633b6611-d712-4590-a5af-70b7da8d6fa5"
+  }
+}
